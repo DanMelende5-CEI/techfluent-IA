@@ -1,0 +1,32 @@
+# Solo se versiona lo que usa la página (site/), el README y este archivo.
+# Lo de abajo sigue en tu ordenador, pero git no lo sube.
+
+# Imágenes originales y mockups
+/imagenes/
+/Home.png
+/Resultados.png
+/Thank you.png
+
+# Brief, prompt y textos de partida
+/TechFluent IA project.md
+/PROMPT.md
+/Biografía de Daniel.md
+/site/assets/image-prompts.md
+
+# Configuración y memoria de la IA  b
+/.claude/
+/CLAUDE.md
+/MEMORY.md
+/memory/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+*.tmp
+
+# Claves y datos privados
+.env
+.env.*

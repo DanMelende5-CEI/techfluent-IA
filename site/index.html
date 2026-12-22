@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechFluent | Mentoría de inglés 1 a 1 para profesionales tech</title>
+  <meta name="description"
+    content="Mentoría de inglés 1 a 1 para developers, QAs y perfiles tech. Reserva un diagnóstico gratuito de 30 minutos.">
+  <!-- Vista previa en redes. [PENDIENTE: URL completa de la imagen cuando haya dominio] -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="TechFluent: tu código es nivel senior. ¿Y tu inglés?">
+  <meta property="og:description"
+    content="Mentoría de inglés 1 a 1 para profesionales tech. Diagnóstico gratuito de 30 minutos.">
+  <meta property="og:image" content="assets/daniel-melendez.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/techfluent-icon.svg">
+  <link rel="preload" href="assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Marca que hay JavaScript antes de pintar la página -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera (igual en todas las páginas) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318"
+          height="40"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#video" aria-current="page">Bienvenida</a></li>
+          <li><a class="nav-link" href="resultados.html">Resultados</a></li>
+          <li><a class="nav-link" href="reserva.html">Reserva y FAQ</a></li>
+        </ul>
+        <a class="btn" href="reserva.html">Reservar diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===== 0. Hero con el vídeo ===== -->
+    <section class="section hero">
+      <div class="container hero-inner">
+        <div class="tabs">
+          <div class="tab-list" role="tablist" aria-label="Archivos de ejemplo">
+            <button class="tab" type="button" role="tab" id="tab-json" aria-controls="panel-json"
+              aria-selected="true"><span class="tab-dot tab-dot--orange"
+                aria-hidden="true"></span>techFluent.json</button>
+            <button class="tab" type="button" role="tab" id="tab-ts" aria-controls="panel-ts" aria-selected="false"
+              tabindex="-1"><span class="tab-dot tab-dot--blue" aria-hidden="true"></span>Tech_Interview.ts</button>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-json" aria-labelledby="tab-json" tabindex="0">
+            <code>{ <span class="code-key">"para"</span>: <span class="code-str">"devs, QAs y perfiles tech"</span>, <span class="code-key">"bloqueo"</span>: <span class="code-str">"inglés"</span> }</code>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-ts" aria-labelledby="tab-ts" tabindex="0">
+            <code
+              lang="en"><span class="code-fn">expect</span>(English).<span class="code-key">toBe</span>(<span class="code-str">'Fluent'</span>);</code>
+          </div>
+        </div>
+
+        <p class="comment">// Mentoría de inglés 1 a 1 para profesionales tech</p>
+        <h1>Tu código es <span class="text-blue">nivel senior</span>. <br class="br-wide">¿Y tu <span
+            class="text-orange">inglés</span>?</h1>
+
+        <div class="window video-window" id="video">
+          <div class="window-bar">
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-title">mira_esto_primero.mp4</span>
+          </div>
+          <div class="video-frame">
+            <img class="video-poster" src="assets/daniel-melendez.webp"
+              alt="Daniel Meléndez con auriculares, mirando a la cámara" width="768" height="1024">
+            <p class="video-label">Vídeo próximamente</p>
+          </div>
+        </div>
+
+        <a class="btn btn--big" href="reserva.html">Reserva tu diagnóstico gratis</a>
+      </div>
+    </section>
+
+    <!-- ===== 1. El problema ===== -->
+    <section class="section" aria-labelledby="titulo-problema">
+      <div class="container">
+        <p class="section-label text-purple">01 · El problema</p>
+        <h2 id="titulo-problema">Eres bueno programando.<br>Tu inglés todavía no <span class="text-orange">fluye</span>.
+        </h2>
+        <p class="story">Son las 9:58. La <span lang="en">daily</span> empieza en dos minutos y tienes un nudo en el
+          estómago. Sabes perfectamente lo que hiciste ayer, pero cuando te toca hablar las palabras no salen, así que
+          dices lo mínimo y vuelves a silenciar el micro. Más tarde ves una vacante remota pagada en USD. Tu <span
+            lang="en">stack</span>, perfecto. Hasta que lees «entrevistas en inglés» y cierras la pestaña.</p>
+
+        <ul class="grid grid--3">
+          <li class="card card--problem">
+            <svg class="icon text-purple" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v6M12 16.5v.5" />
+            </svg>
+            <h3 class="h4">Miedo a las <span lang="en">dailies</span> con clientes de EE. UU.</h3>
+            <p>Sabes lo que quieres decir, pero no te sale. Así que te limitas a un «<span lang="en">no blockers</span>»
+              y rezas para que nadie te haga preguntas.</p>
+          </li>
+          <li class="card card--problem">
+            <svg class="icon text-green" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 8h18v11H3zM9 8V5h6v3M3 13h18" />
+            </svg>
+            <h3 class="h4">Oportunidades a las que nunca aplicaste</h3>
+            <p>Has visto pasar vacantes increíbles pagadas en USD porque la entrevista era en inglés.</p>
+          </li>
+          <li class="card card--problem">
+            <svg class="icon text-orange" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 20h17M7 20v-6M12 20V6M17 20v-9" />
+            </svg>
+            <h3 class="h4">Un techo salarial que no logras romper</h3>
+            <p>Tienes nivel <span lang="en">senior</span>, pero tu salario está topado porque no puedes liderar
+              conversaciones con <span lang="en">stakeholders</span> internacionales.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 2. El coste de esperar ===== -->
+    <section class="section" aria-labelledby="titulo-coste">
+      <div class="container split">
+        <div>
+          <p class="section-label text-orange">02 · El coste de esperar</p>
+          <h2 id="titulo-coste">Cada trimestre que esperas es otro trimestre cobrando <span class="text-orange">sueldo
+              local</span>.</h2>
+          <p>Tus habilidades ya te califican para roles internacionales. Lo que frena tu rango salarial es tu inglés, y
+            cada mes que lo pospones la brecha se hace más grande.</p>
+        </div>
+        <figure class="card card--problem cost-chart">
+          <div class="bar-row">
+            <span>rol_local</span>
+            <span class="bar" aria-hidden="true"><span class="bar-fill bar-fill--local"></span></span>
+          </div>
+          <div class="bar-row">
+            <span>rol_intl</span>
+            <span class="bar" aria-hidden="true"><span class="bar-fill bar-fill--intl"></span></span>
+          </div>
+          <figcaption>
+            <p class="comment">// mismas skills, mismo stack. La diferencia es el inglés.</p>
+            <p class="note">Ejemplo ilustrativo: la barra del rol internacional es más larga que la del rol local.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 3. Metodología ===== -->
+    <section class="section" aria-labelledby="titulo-metodo">
+      <div class="container">
+        <div class="split split--top">
+          <div>
+            <p class="section-label text-green">03 · La solución</p>
+            <h2 id="titulo-metodo">Metodología <span class="text-blue">Tech</span><span
+                class="text-orange">Fluent</span>, basada en el MCER</h2>
+            <p>El Marco Común Europeo de Referencia (MCER) describe los niveles por lo que puedes <em>hacer</em> con el
+              idioma. Aquí lo aplicamos a tu trabajo real: el progreso se mide en tareas, no en unidades de gramática.
+            </p>
+
+            <!-- Barra de progreso de B1 a C1 -->
+            <ol class="levels" aria-label="Progreso de B1 a C1">
+              <li class="level-b1">B1</li>
+              <li class="level-b2">B2</li>
+              <li class="level-c1">C1</li>
+            </ol>
+
+            <ul class="goals">
+              <li><span class="goal-level level-b1">B1</span> Puedo decir qué hice, qué haré y qué me bloquea.</li>
+              <li><span class="goal-level level-b2">B2</span> Puedo explicar un problema técnico y defender una solución.</li>
+              <li><span class="goal-level level-c1">C1</span> Puedo responder preguntas inesperadas y negociar con matices.</li>
+            </ul>
+          </div>
+
+          <div class="window">
+            <div class="window-bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">roadmap.json</span>
+            </div>
+            <pre class="window-body"><code>{
+  <span class="code-key">"fase_1"</span>: {
+    <span class="code-key">"objetivo"</span>: <span class="code-str">"Fluidez en rituales Agile"</span>,
+    <span class="code-key">"nivel_mcer"</span>: <span class="level-b1">"B1"</span>,
+    <span class="code-key">"foco"</span>: [<span class="code-str">"Daily updates"</span>, <span class="code-str">"Sprint review"</span>]
+  },
+  <span class="code-key">"fase_2"</span>: {
+    <span class="code-key">"objetivo"</span>: <span class="code-str">"Reporte técnico"</span>,
+    <span class="code-key">"nivel_mcer"</span>: <span class="level-b2">"B2"</span>,
+    <span class="code-key">"foco"</span>: [<span class="code-str">"Code review"</span>, <span class="code-str">"Bug reporting"</span>]
+  },
+  <span class="code-key">"fase_3"</span>: {
+    <span class="code-key">"objetivo"</span>: <span class="code-str">"Crecimiento profesional"</span>,
+    <span class="code-key">"nivel_mcer"</span>: <span class="level-c1">"C1"</span>,
+    <span class="code-key">"foco"</span>: [<span class="code-str">"Interviews"</span>, <span class="code-str">"Salary negotiation"</span>]
+  }
+}</code></pre>
+          </div>
+        </div>
+
+        <!-- Los cuatro pasos -->
+        <ol class="grid grid--4 steps">
+          <li class="card card--solution">
+            <h3 class="h4"><span class="text-green">1.</span> Diagnosticar</h3>
+            <p>En la sesión gratuita de 30 minutos estimamos tu nivel con situaciones reales. Es una estimación, no un
+              certificado.</p>
+          </li>
+          <li class="card card--solution">
+            <h3 class="h4"><span class="text-green">2.</span> Fijar objetivos</h3>
+            <p>Cada objetivo es una tarea de tu trabajo, escrita como «Puedo...».</p>
+          </li>
+          <li class="card card--solution">
+            <h3 class="h4"><span class="text-green">3.</span> Practicar</h3>
+            <p>Sesiones 1 a 1 que simulan la tarea en sí.</p>
+          </li>
+          <li class="card card--solution">
+            <h3 class="h4"><span class="text-green">4.</span> Comprobar</h3>
+            <p>Repites la misma tarea y la comparamos con tu punto de partida.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ¿No eres developer? (compacta) ===== -->
+    <section class="section section--compact" aria-labelledby="titulo-nodev">
+      <div class="container">
+        <div class="card card--solution nodev">
+          <!-- Dibujo sencillo: dos globos de diálogo -->
+          <svg class="nodev-art" viewBox="0 0 160 120" aria-hidden="true">
+            <path class="stroke-blue" d="M10 10h90v50H45L25 76V60H10z" />
+            <path class="stroke-orange" d="M60 72h50l22 18V72h18V34h-36" />
+            <path class="stroke-green" d="M28 28h52M28 42h34" />
+          </svg>
+          <div>
+            <h2 class="h4" id="titulo-nodev">¿No eres <span class="text-blue" lang="en">developer</span>?</h2>
+            <p>También puedes empezar desde un nivel básico (<span class="level-a">A1</span> o <span class="level-a">A2</span>). Mismo formato 1 a 1 y mismo diagnóstico gratuito,
+              con situaciones del día a día y del trabajo en lugar de las de Agile.</p>
+            <a class="btn" href="reserva.html">Reservar diagnóstico</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Conoce a tu teacher ===== -->
+    <section class="section" aria-labelledby="titulo-teacher">
+      <div class="container">
+        <div class="split split--top">
+          <figure class="teacher-photo">
+            <img src="assets/daniel-melendez.webp" alt="Daniel Meléndez con auriculares y sus dos gatos" width="768"
+              height="1024" loading="lazy">
+            <figcaption class="tags">
+              <span class="tag tag--orange" lang="en">English teacher</span>
+              <span class="tag tag--blue" lang="en">QA Engineer</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <p class="section-label text-orange">04 · Conoce a tu <span lang="en">teacher</span></p>
+            <h2 id="titulo-teacher">Daniel <span class="text-blue">Meléndez</span></h2>
+            <p>¡Hola!</p>
+            <p>Soy profesor de inglés y <span lang="en">QA Engineer</span> con más de 15 años combinando mis dos grandes
+              pasiones, los idiomas y la tecnología.</p>
+            <p>También soy Licenciado en Idiomas Modernos en la Universidad Central de Venezuela; domino tanto el inglés
+              como el portugués. También cuento con la certificación CELTA de Cambridge English. En el ámbito
+              tecnológico, poseo la certificación ISTQB Foundation Level y conocimientos en SDLC, Java, IA, <span
+                lang="en">automation frameworks</span> y CI/CD.</p>
+            <p>A lo largo de mi trayectoria, he colaborado con instituciones de prestigio como la Universidad Central de
+              Venezuela, la Universidad de Buenos Aires y <span lang="en">The British Council</span>, en Caracas y
+              Buenos Aires. En la industria del software he trabajado como QA para empresas como Globant y Aditi
+              Consulting en proyectos importantes para gigantes del <span lang="en">Fortune 500</span> como Johnson
+              &amp; Johnson, Wabtec y CN Rail.</p>
+
+            <ul class="grid grid--3 stats">
+              <li class="card card--orange"><strong>10+</strong> años enseñando inglés</li>
+              <li class="card card--blue"><strong>5+</strong> años trabajando en IT</li>
+              <li class="card card--orange"><strong>1 a 1</strong> sesiones personalizadas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid--2 credentials">
+          <div class="card card--orange">
+            <h3 class="h4">Credenciales de enseñanza</h3>
+            <ul class="list">
+              <li>Licenciado en Idiomas Modernos, Universidad Central de Venezuela</li>
+              <li>CELTA, Cambridge English</li>
+              <li>Inglés y portugués</li>
+              <li>Universidad Central de Venezuela, Universidad de Buenos Aires y <span lang="en">The British
+                  Council</span></li>
+            </ul>
+          </div>
+          <div class="card card--blue">
+            <h3 class="h4">Credenciales tech</h3>
+            <ul class="list">
+              <li><span lang="en">ISTQB Foundation Level</span></li>
+              <li>SDLC, Java, <span lang="en">AI automation frameworks</span> y CI/CD</li>
+              <li>QA en Globant y Aditi Consulting</li>
+              <li>Proyectos para Johnson &amp; Johnson, Wabtec y CN Rail</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Llamada final ===== -->
+    <section class="section" aria-labelledby="titulo-cta">
+      <div class="container">
+        <div class="card card--solution cta">
+          <p class="section-label text-green">05 · Diagnóstico gratuito</p>
+          <h2 id="titulo-cta">¿Listo para auditar tu nivel real de <span class="text-purple">inglés técnico</span>?</h2>
+          <p>Reserva una sesión 1 a 1 gratuita de 30 minutos. Analizaremos tus bloqueos en las ceremonias ágiles y
+            crearemos tu <span lang="en">roadmap</span> personalizado hacia vacantes internacionales.</p>
+          <a class="btn btn--big" href="reserva.html">Reserva tu diagnóstico gratis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie (igual en todas las páginas) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318"
+          height="40"></a>
+      <p>Inglés para el mundo tech · © 2026 Daniel Meléndez</p>
+      <ul class="social">
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank"
+            rel="noopener noreferrer"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16">LinkedIn<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+        </li>
+        <li><a href="https://wa.me/34685420964" target="_blank" rel="noopener noreferrer"><img
+              src="assets/icons/whatsapp.svg" alt="" width="16" height="16">WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -8,7 +8,7 @@ Es una versión nueva de [danielmelendezcei.com](https://danielmelendezcei.com/)
 
 ## Estado
 
-En desarrollo y sin publicar. Las cuatro páginas están construidas; lo que falta está en [Antes de publicar](#antes-de-publicar).
+En desarrollo y sin publicar. Las cinco páginas están construidas; lo que falta está en [Antes de publicar](#antes-de-publicar).
 
 ## Tecnología
 
@@ -31,6 +31,7 @@ Solo HTML, CSS y JavaScript, sin frameworks, librerías ni proceso de compilaci�
     ├── resultados.html     Testimonios, antes y después, clase de muestra
     ├── reserva.html        Reserva, preguntas frecuentes y contacto
     ├── gracias.html        Página de gracias y cómo prepararse
+    ├── privacidad.html     Política de privacidad
     ├── css/
     │   └── styles.css      Todos los estilos; colores y tamaños en variables
     ├── js/
@@ -44,7 +45,7 @@ Solo HTML, CSS y JavaScript, sin frameworks, librerías ni proceso de compilaci�
         └── icons/                  LinkedIn y WhatsApp
 ```
 
-La cabecera y el pie se repiten en los cuatro HTML: si cambias uno, cambia los cuatro.
+La cabecera y el pie se repiten en los cinco HTML: si cambias uno, cambia los cinco.
 
 Los mockups, las imágenes originales, el brief y la memoria de la IA no los usa la página, así que `.gitignore` los deja fuera del repositorio.
 
@@ -78,7 +79,7 @@ Sin probar todavía: un envío real del formulario, la reproducción de un víde
 
 - [ ] Añadir el vídeo.
 - [ ] Confirmar un envío real del formulario y repetirlo desde el dominio definitivo.
-- [ ] Completar la política de privacidad y mencionar FormSubmit.
+- [ ] Revisar la política de privacidad (`privacidad.html`), a ser posible con un profesional, y actualizarla si se añade un vídeo de YouTube o Vimeo.
 - [ ] Comprobar los objetivos B1, B2 y C1 con los descriptores oficiales del MCER.
 - [ ] Poner la URL completa de la imagen para redes cuando haya dominio.
 - [ ] Elegir el hosting.

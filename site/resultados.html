@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultados | TechFluent</title>
+  <meta name="description" content="Testimonios, un antes y después de una daily y una clase de muestra de la mentoría TechFluent.">
+  <!-- Vista previa en redes. [PENDIENTE: URL completa de la imagen cuando haya dominio] -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Resultados de la mentoría TechFluent">
+  <meta property="og:description" content="Testimonios, un antes y después de una daily y una clase de muestra de la mentoría TechFluent.">
+  <meta property="og:image" content="assets/daniel-melendez.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/techfluent-icon.svg">
+  <link rel="preload" href="assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Marca que hay JavaScript antes de pintar la página -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera (igual en todas las páginas) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318" height="40"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#video">Bienvenida</a></li>
+          <li><a class="nav-link" href="resultados.html" aria-current="page">Resultados</a></li>
+          <li><a class="nav-link" href="reserva.html">Reserva y FAQ</a></li>
+        </ul>
+        <a class="btn" href="reserva.html">Reservar diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===== Cabecera de la página ===== -->
+    <section class="section page-hero">
+      <div class="container">
+        <p class="comment">// resultados.log</p>
+        <h1>Ya viste cómo funciona el método. <span class="text-green">Esto es lo que ha cambiado para otros.</span></h1>
+        <a class="text-link text-link--block" href="index.html#video">Volver a ver el vídeo</a>
+      </div>
+    </section>
+
+    <!-- ===== 1. Testimonios ===== -->
+    <section class="section" aria-labelledby="titulo-testimonios">
+      <div class="container">
+        <p class="section-label text-purple">01 · Testimonios</p>
+        <h2 id="titulo-testimonios"><span lang="en">Developers</span> que dejaron de <span class="text-purple">silenciar el micro</span></h2>
+
+        <div class="grid grid--2">
+          <figure class="card card--problem testimonial">
+            <p class="badge badge--purple">✓ superó una entrevista en EE. UU.</p>
+            <blockquote><p>«Tres entrevistas técnicas en inglés y pasé las tres. Las simulaciones fueron más difíciles que las reales.»</p></blockquote>
+            <figcaption class="person">
+              <span class="avatar avatar--purple" aria-hidden="true">LG</span>
+              <span><strong>Laura G.</strong><br><span lang="en">Frontend Developer</span> · Startup fintech de EE. UU.</span>
+            </figcaption>
+          </figure>
+          <figure class="card card--solution testimonial">
+            <p class="badge badge--green">✓ ahora lidera la daily</p>
+            <blockquote><p>«Antes temía las dailies. Ahora las dirijo para un equipo repartido en tres husos horarios.»</p></blockquote>
+            <figcaption class="person">
+              <span class="avatar avatar--green" aria-hidden="true">MR</span>
+              <span><strong>Martín R.</strong><br><span lang="en">QA Automation Engineer</span> · Consultora</span>
+            </figcaption>
+          </figure>
+          <figure class="card card--problem testimonial">
+            <p class="badge badge--purple">✓ negoció su salario en USD</p>
+            <blockquote><p>«La fase 3 me dio las frases exactas para negociar. Pedí más que nunca y lo conseguí.»</p></blockquote>
+            <figcaption class="person">
+              <span class="avatar avatar--purple" aria-hidden="true">CP</span>
+              <span><strong>Carlos P.</strong><br><span lang="en">Backend Developer</span> · Scale-up SaaS</span>
+            </figcaption>
+          </figure>
+          <figure class="card card--solution testimonial">
+            <p class="badge badge--green">✓ presenta en la sprint review</p>
+            <blockquote><p>«Ahora hago yo las demos de mis features al cliente. Antes las hacía mi PM por mí.»</p></blockquote>
+            <figcaption class="person">
+              <span class="avatar avatar--green" aria-hidden="true">AS</span>
+              <span><strong>Ana S.</strong><br><span lang="en">DevOps Engineer</span> · E-commerce</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Antes y después ===== -->
+    <section class="section" aria-labelledby="titulo-antes">
+      <div class="container">
+        <p class="section-label text-green">02 · Antes y después</p>
+        <h2 id="titulo-antes">La misma <span lang="en">daily</span>, antes y después del <span class="text-green">método</span></h2>
+
+        <div class="grid grid--code">
+          <div class="window window--before">
+            <div class="window-bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">daily_antes.ts</span>
+            </div>
+            <div class="window-body">
+              <p class="code-comment">// dudas, vaguedad, sin ownership</p>
+<pre class="diff diff--old" lang="en"><code><span>- say("Ehh... yesterday I was working in the...</span>
+<span>-   the bug of login, and... I think is fixed?</span>
+<span>-   Maybe. I don't have blockers... I think.")</span></code></pre>
+            </div>
+          </div>
+          <div class="window window--after">
+            <div class="window-bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window-title">daily_despues.ts</span>
+            </div>
+            <div class="window-body">
+              <p class="code-comment">// claro, estructurado, con seguridad</p>
+<pre class="diff diff--new" lang="en"><code><span>+ say("Yesterday I fixed the login timeout bug.</span>
+<span>+   The PR is up for review. Today I'm writing</span>
+<span>+   tests for it. No blockers on my side.")</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Clase de muestra ===== -->
+    <section class="section" aria-labelledby="titulo-clase">
+      <div class="container split split--top">
+        <div>
+          <p class="section-label text-purple">03 · Clase de muestra</p>
+          <h2 id="titulo-clase">Así es una sesión: <span class="text-purple" lang="en">code review</span> simulada</h2>
+          <p>Tomamos un <span lang="en">pull request</span> real y lo revisamos juntos en inglés. Practicas cómo dar y recibir <span lang="en">feedback</span> con frases que usarás al día siguiente.</p>
+          <ul class="phrases" lang="en">
+            <li>"<span class="text-purple">Could you walk me through</span> this change?"</li>
+            <li>"<span class="text-purple">I'd suggest</span> extracting this into a helper."</li>
+            <li>"<span class="text-purple">LGTM, just one nit:</span> rename this variable."</li>
+            <li>"<span class="text-purple">What's the reasoning behind</span> this approach?"</li>
+          </ul>
+        </div>
+
+        <div class="window">
+          <div class="window-bar">
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-title">PR #128 · fix/login-timeout</span>
+          </div>
+          <div class="window-body review" lang="en">
+<pre><code><span class="code-fn">async function</span> <span class="code-key">login</span>(user) {
+  <span class="code-fn">const</span> res = <span class="code-fn">await</span> api.post(<span class="code-str">'/auth'</span>, user);
+  <span class="code-fn">return</span> res.data;
+}</code></pre>
+            <div class="review-comment">
+              <span class="avatar avatar--purple" aria-hidden="true">DM</span>
+              <p><strong>Daniel</strong> · <span lang="es">revisor</span><br>"<span class="text-purple">Could you walk me through</span> how we handle a timeout here? <span class="text-purple">I'd suggest</span> adding a retry."</p>
+            </div>
+            <div class="review-comment review-comment--reply">
+              <span class="avatar avatar--green" aria-hidden="true" lang="es">TÚ</span>
+              <p><strong lang="es">Tú</strong><br>"Good catch. I'll add exponential backoff and a test for it."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Llamada final ===== -->
+    <section class="section" aria-labelledby="titulo-cta">
+      <div class="container">
+        <div class="card card--solution cta">
+          <h2 id="titulo-cta">¿Aún tienes dudas? La primera sesión es solo un <span class="text-green">diagnóstico</span>.</h2>
+          <p>Sin compromiso y sin presión de venta. Saldrás sabiendo dónde estás y en qué trabajar a continuación.</p>
+          <a class="btn btn--big" href="reserva.html">Reserva tu diagnóstico gratis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie (igual en todas las páginas) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318" height="40"></a>
+      <p>Inglés para el mundo tech · © 2026 Daniel Meléndez</p>
+      <ul class="social">
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16">LinkedIn<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="https://wa.me/34685420964" target="_blank" rel="noopener noreferrer"><img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

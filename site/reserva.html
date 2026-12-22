@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva y FAQ | TechFluent</title>
+  <meta name="description" content="Reserva tu diagnóstico gratuito de 30 minutos, resuelve tus dudas o escribe a Daniel.">
+  <!-- Vista previa en redes. [PENDIENTE: URL completa de la imagen cuando haya dominio] -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Reserva tu diagnóstico gratuito de 30 minutos">
+  <meta property="og:description" content="Reserva tu diagnóstico gratuito de 30 minutos, resuelve tus dudas o escribe a Daniel.">
+  <meta property="og:image" content="assets/daniel-melendez.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/techfluent-icon.svg">
+  <link rel="preload" href="assets/fonts/jetbrains-mono-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Marca que hay JavaScript antes de pintar la página -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera (igual en todas las páginas) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318" height="40"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#video">Bienvenida</a></li>
+          <li><a class="nav-link" href="resultados.html">Resultados</a></li>
+          <li><a class="nav-link" href="reserva.html" aria-current="page">Reserva y FAQ</a></li>
+        </ul>
+        <a class="btn" href="reserva.html">Reservar diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ===== Reserva ===== -->
+    <section class="section">
+      <div class="container split split--top">
+        <div>
+          <p class="comment">// reservar_sesion.ts</p>
+          <h1>Reserva tu <span class="text-green">diagnóstico gratuito de 30 min</span></h1>
+          <p>Una videollamada 1 a 1 con Daniel. Esto es lo que pasa:</p>
+          <ol class="session">
+            <li>
+              <span class="session-num" aria-hidden="true">01</span>
+              <div>
+                <h2 class="h4">Revisamos tu nivel</h2>
+                <p>Una conversación corta basada en situaciones reales: una <span lang="en">daily</span>, un reporte de <span lang="en">bug</span>, una pregunta de entrevista.</p>
+              </div>
+            </li>
+            <li>
+              <span class="session-num" aria-hidden="true">02</span>
+              <div>
+                <h2 class="h4">Detectamos tus bloqueos</h2>
+                <p>Identificamos exactamente dónde te frena el inglés en las ceremonias ágiles.</p>
+              </div>
+            </li>
+            <li>
+              <span class="session-num" aria-hidden="true">03</span>
+              <div>
+                <h2 class="h4">Te llevas un <span lang="en">roadmap</span></h2>
+                <p>Un plan personalizado hacia roles internacionales, tuyo para siempre.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="window booking">
+          <div class="window-bar">
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-title">calendar.app.google</span>
+          </div>
+          <div class="window-body">
+            <p>30 min · Google Meet</p>
+            <p class="booking-price text-green">Gratis</p>
+            <a class="btn btn--big" href="https://calendar.app.google/fdMPdMrMuRQhxiQx7" target="_blank" rel="noopener noreferrer">Elige tu hora en Google Calendar<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+            <p><a class="text-link text-link--block" href="gracias.html">¿Ya reservaste? Confírmalo aquí</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 1. Preguntas frecuentes ===== -->
+    <section class="section" aria-labelledby="titulo-faq">
+      <div class="container faq">
+        <p class="section-label text-purple">01 · Preguntas frecuentes</p>
+        <h2 id="titulo-faq">Lo que los <span lang="en">developers</span> preguntan <span class="text-purple">de verdad</span></h2>
+
+        <details open>
+          <summary>¿Es solo para developers avanzados?</summary>
+          <p>No. Las sesiones se adaptan a tu nivel actual, desde juniors que preparan su primer rol internacional hasta seniors que quieren liderar conversaciones con <span lang="en">stakeholders</span>. Si no trabajas en desarrollo, también puedes empezar desde un nivel básico.</p>
+        </details>
+        <details>
+          <summary>¿Tengo que preparar algo?</summary>
+          <p>Nada especial. Solo piensa en una situación de trabajo en inglés que te cueste.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto tardaré en notar el progreso?</summary>
+          <p>Depende de tu nivel de partida y de cuánto practiques. Por eso no prometemos un nivel en una fecha concreta.</p>
+        </details>
+        <details>
+          <summary>¿Trabajas con QA, DevOps y otros perfiles tech?</summary>
+          <p>Sí. Daniel también es <span lang="en">QA Engineer</span>.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta después del diagnóstico?</summary>
+          <p>12 € por hora. El programa se basa en 10 clases de una hora, 120 € en total, con dos sesiones por semana. El diagnóstico es gratuito.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa si falto a una sesión?</summary>
+          <p>Avisa a Daniel con al menos 24 horas de antelación.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Riesgo ===== -->
+    <section class="section" aria-labelledby="titulo-riesgo">
+      <div class="container">
+        <div class="card card--solution risk">
+          <svg class="icon text-green" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.500 8-8 10-4.500-2-8-5-8-10V6zM8.500 12l2.500 2.500 4.500-5"/></svg>
+          <div>
+            <h2 id="titulo-riesgo">Lo único que arriesgas son <span class="text-green">30 minutos</span> de tu tiempo.</h2>
+            <p>Es gratis, sin tarjeta y sin contrato. Si no te resulta útil, solo habrás perdido media hora.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Contacto ===== -->
+    <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container split split--top">
+        <div>
+          <p class="section-label text-green">02 · Contacto</p>
+          <h2 id="titulo-contacto">¿Prefieres <span class="text-green">escribir</span> primero?</h2>
+          <p>Envía un mensaje y Daniel te responderá personalmente. O escríbele directamente:</p>
+          <ul class="contact-links">
+            <li><a class="btn btn--outline" href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16">LinkedIn<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+            <li><a class="btn btn--outline" href="https://wa.me/34685420964" target="_blank" rel="noopener noreferrer"><img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+          </ul>
+        </div>
+
+        <div class="card card--solution">
+          <noscript><p class="noscript-note">Para usar el formulario necesitas JavaScript. Escríbeme por <a href="https://wa.me/34685420964" target="_blank" rel="noopener noreferrer">WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> o <a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.</p></noscript>
+
+          <form class="form" id="form-contacto" method="post" action="https://formsubmit.co/danmelendez1986@gmail.com"/>
+            <p class="note">Todos los campos son obligatorios.</p>
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ada Lovelace" required aria-describedby="error-nombre">
+              <p class="field-error" id="error-nombre"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="ada@empresa.dev" required aria-describedby="error-email">
+              <p class="field-error" id="error-email"></p>
+            </div>
+            <div class="field">
+              <label for="rol">Tu rol</label>
+              <select id="rol" name="rol" required aria-describedby="error-rol">
+                <option value="">Elige tu rol</option>
+                <option>Developer</option>
+                <option>QA</option>
+                <option>DevOps</option>
+                <option>Otro perfil tech</option>
+                <option>No trabajo en tech</option>
+              </select>
+              <p class="field-error" id="error-rol"></p>
+            </div>
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Qué situación en inglés te pone más nervioso?" required aria-describedby="error-mensaje"></textarea>
+              <p class="field-error" id="error-mensaje"></p>
+            </div>
+            <div class="field">
+              <div class="check">
+                <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="error-privacidad">
+                <label for="privacidad">He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener noreferrer">política de privacidad<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>.</label>
+              </div>
+              <p class="field-error" id="error-privacidad"></p>
+            </div>
+
+            <!-- Trampa anti-spam: las personas no la ven -->
+            <div class="honeypot" aria-hidden="true">
+              <label for="_honey">No rellenes este campo</label>
+              <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- El botón se activa desde js/contact.js -->
+            <button class="btn btn--big" type="submit" disabled>Enviar mensaje</button>
+            <div class="form-status" id="form-status" aria-live="polite"></div>
+            <p class="note">El mensaje se envía a través de FormSubmit, que guarda los envíos durante 30 días.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie (igual en todas las páginas) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html"><img src="assets/techfluent-logo.svg" alt="TechFluent, inicio" width="318" height="40"></a>
+      <p>Inglés para el mundo tech · © 2026 Daniel Meléndez</p>
+      <ul class="social">
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="https://www.linkedin.com/in/daniel-melendez-breto-testing/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/linkedin.svg" alt="" width="16" height="16">LinkedIn<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+        <li><a href="https://wa.me/34685420964" target="_blank" rel="noopener noreferrer"><img src="assets/icons/whatsapp.svg" alt="" width="16" height="16">WhatsApp<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
